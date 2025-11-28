@@ -1,0 +1,25 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Platforms build directories
+android/.gradle/
+android/app/build/
+ios/Pods/
+macos/Flutter/ephemeral/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# Xcode
+**/*.xcworkspace
+**/*.xcuserdatad
+**/*.xcuserstate
+
+# IDE
+.idea/
+.vscode/
